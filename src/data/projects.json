@@ -1,0 +1,365 @@
+[
+ {
+  "slug": "the-marlow-residence",
+  "title": "The Marlow Residence",
+  "category": "Organic Modern",
+  "intro": "A dated coastal bungalow reimagined into a light-filled, breezy home that finally lives up to its ocean-side setting.",
+  "cover": "/images/projects/marlow-cover.webp",
+  "facts": {
+   "Client": "The Marlow Family",
+   "Location": "Newport Beach, CA",
+   "Service": "Renovation & Remodeling",
+   "Duration": "9 months",
+   "Year": "2024",
+   "Size": "2,850 sq ft"
+  },
+  "sections": {
+   "The Brief": "The Marlows bought a 1970s beach bungalow for the location, not the layout. Low ceilings, small windows, and heavy dark finishes meant the home barely acknowledged the ocean two blocks away. They wanted a space that finally let the light — and the setting — in.",
+   "The Challenge": "Decades of piecemeal additions had left the home choppy and dark, with small window openings and low ceilings that blocked both natural light and any real connection to the coastal surroundings just outside.",
+   "The Approach": "We opened up ceiling lines where structurally possible, replaced small windows with larger openings framing ocean-adjacent views, and grounded the palette in bleached oak, white plaster, and woven natural textures — coastal without falling into cliché.",
+   "The Result": "The Marlow Residence now feels like an extension of its setting — bright, breezy, and quietly confident, with a material palette that will age as gracefully as the location itself."
+  },
+  "gallery": [
+   "/images/projects/marlow-1.webp",
+   "/images/projects/marlow-2.webp",
+   "/images/projects/marlow-3.webp",
+   "/images/projects/marlow-4.webp",
+   "/images/projects/marlow-5.webp",
+   "/images/projects/marlow-6.webp",
+   "/images/projects/marlow-7.webp",
+   "/images/projects/marlow-8.webp",
+   "/images/projects/marlow-9.webp"
+  ],
+  "n": 11
+ },
+ {
+  "slug": "the-everly-residence",
+  "title": "The Everly Residence",
+  "category": "Modern Traditional",
+  "intro": "A dated mountain cabin reworked into a warm, modern retreat that still feels rooted in its alpine setting.",
+  "cover": "/images/projects/everly-cover.webp",
+  "facts": {
+   "Client": "The Everly Family",
+   "Location": "Aspen, CO",
+   "Service": "Renovation & Remodeling",
+   "Duration": "8 months",
+   "Year": "2025",
+   "Size": "2,700 sq ft"
+  },
+  "sections": {
+   "The Brief": "The Everlys' mountain home had the right bones — timber framing, a great site — but decades-old finishes and a closed-off layout made it feel more like a dark cabin than a home they wanted to spend real time in.",
+   "The Challenge": "Heavy dark wood paneling, small windows, and a chopped-up floor plan blocked both natural light and the mountain views the property was actually chosen for.",
+   "The Approach": "We kept the timber character that made the home special, but opened the layout, enlarged key windows toward the view, and balanced the existing wood with lighter plaster and stone so the space feels warm without feeling heavy.",
+   "The Result": "The Everly Residence now feels like the mountain retreat it always should have been — grounded, warm, and finally in conversation with the view outside."
+  },
+  "gallery": [
+   "/images/projects/everly-1.webp",
+   "/images/projects/everly-2.webp",
+   "/images/projects/everly-3.webp",
+   "/images/projects/everly-4.webp",
+   "/images/projects/everly-5.webp",
+   "/images/projects/everly-6.webp",
+   "/images/projects/everly-7.webp",
+   "/images/projects/everly-8.webp",
+   "/images/projects/everly-9.webp"
+  ],
+  "n": 11
+ },
+ {
+  "slug": "the-ashgrove-residence",
+  "title": "The Ashgrove Residence",
+  "category": "Organic Modern",
+  "intro": "A disconnected floor plan transformed into one warm, open living space — anchored by walnut tones and natural materials throughout.",
+  "cover": "/images/projects/ashgrove-cover.webp",
+  "facts": {
+   "Client": "The Ashgrove Family",
+   "Location": "Austin, TX",
+   "Service": "Full-Service Design",
+   "Duration": "7 months",
+   "Year": "2025",
+   "Size": "2,400 sq ft"
+  },
+  "sections": {
+   "The Brief": "The Ashgrove Residence began as a full-home renovation for a family who wanted their space to feel calm, considered, and lived-in — not showroom-perfect. The existing layout was disconnected, with each room feeling separate from the next.",
+   "The Challenge": "The home's original floor plan boxed the kitchen, dining, and living areas into three closed-off rooms, leaving the space feeling smaller than it actually was and making everyday life feel disjointed rather than natural.",
+   "The Approach": "We opened the layout to create one continuous living space, anchored by warm walnut tones, soft plaster walls, and natural materials throughout. Every piece — from the sculptural sofa to the dining chairs — was chosen to feel collected over time, not purchased all at once.",
+   "The Result": "What was once three disconnected rooms is now a single, warm, open space that the family actually lives in daily — functional, personal, and built to feel timeless rather than trend-driven."
+  },
+  "gallery": [
+   "/images/projects/ashgrove-1.webp",
+   "/images/projects/ashgrove-2.webp",
+   "/images/projects/ashgrove-3.webp",
+   "/images/projects/ashgrove-4.webp",
+   "/images/projects/ashgrove-5.webp",
+   "/images/projects/ashgrove-6.webp",
+   "/images/projects/ashgrove-7.webp",
+   "/images/projects/ashgrove-8.webp",
+   "/images/projects/ashgrove-9.webp"
+  ],
+  "n": 11
+ },
+ {
+  "slug": "the-ferris-residence",
+  "title": "The Ferris Residence",
+  "category": "Japandi",
+  "intro": "A dated, closed-off renovation reworked into a calm, Japandi-inspired home built around light and natural materials.",
+  "cover": "/images/projects/ferris-cover.webp",
+  "facts": {
+   "Client": "The Ferris Family",
+   "Location": "Seattle, WA",
+   "Service": "Renovation & Remodeling",
+   "Duration": "5 months",
+   "Year": "2024",
+   "Size": "1,850 sq ft"
+  },
+  "sections": {
+   "The Brief": "The Ferris family bought a 1970s home with strong bones but a dated, closed-off interior that didn't match how they actually wanted to live. They wanted a renovation that felt quiet and considered — a home built around natural light and restraint, not a dramatic overhaul that erased the character of the original house.",
+   "The Challenge": "Years of piecemeal updates had left the home with heavy finishes, small disconnected windows, and dark, closed-in rooms that blocked the natural light the site actually had to offer.",
+   "The Approach": "We stripped back the finishes to the home's original structure and rebuilt around light, natural materials, and restraint — oak flooring, soft plaster walls, and low, considered furniture that let each room breathe. Every decision followed one rule: keep only what earns its place.",
+   "The Result": "The Sorrel Residence now feels like a home that was always meant to be this way — calm, light-filled, and unmistakably the Ferris family's own, without a single unnecessary detail."
+  },
+  "gallery": [
+   "/images/projects/ferris-1.webp",
+   "/images/projects/ferris-2.webp",
+   "/images/projects/ferris-3.webp",
+   "/images/projects/ferris-4.webp",
+   "/images/projects/ferris-5.webp",
+   "/images/projects/ferris-6.webp",
+   "/images/projects/ferris-7.webp",
+   "/images/projects/ferris-8.webp",
+   "/images/projects/ferris-9.webp"
+  ],
+  "n": 11
+ },
+ {
+  "slug": "the-linden-residence",
+  "title": "The Linden Residence",
+  "category": "Minimalist",
+  "intro": "A busy family home slowed down into a quiet, cool-toned retreat that feels calm the moment you walk in.",
+  "cover": "/images/projects/linden-cover.webp",
+  "facts": {
+   "Client": "The Linden Family",
+   "Location": "Seattle, WA",
+   "Service": "Full-Service Design",
+   "Duration": "7 months",
+   "Year": "2025",
+   "Size": "2,150 sq ft"
+  },
+  "sections": {
+   "The Brief": "The Lindens didn't need more space, they needed less noise. Between work, kids, and a home that had never quite settled into itself, they wanted somewhere that felt like an exhale rather than another thing to manage.",
+   "The Challenge": "A mix of mismatched furniture, warm clashing tones, and no real material consistency left the home feeling visually busy despite a genuinely good layout underneath.",
+   "The Approach": "We pulled the palette back to cool, quiet tones — soft grey plaster, pale ash wood, muted sage and stone accents — and let each room breathe with fewer, more considered pieces throughout.",
+   "The Result": "The Linden Residence now feels like the calm the family was actually asking for — quiet, cool, and unmistakably settled."
+  },
+  "gallery": [
+   "/images/projects/linden-1.webp",
+   "/images/projects/linden-2.webp",
+   "/images/projects/linden-3.webp",
+   "/images/projects/linden-4.webp",
+   "/images/projects/linden-5.webp",
+   "/images/projects/linden-6.webp",
+   "/images/projects/linden-7.webp",
+   "/images/projects/linden-8.webp",
+   "/images/projects/linden-9.webp"
+  ],
+  "n": 11
+ },
+ {
+  "slug": "the-kessler-residence",
+  "title": "The Kessler Residence",
+  "category": "Organic Modern",
+  "intro": "An awkward, maze-like layout reworked into a calm, easy-to-navigate home without a single wall removed.",
+  "cover": "/images/projects/kessler-cover.webp",
+  "facts": {
+   "Client": "The Kessler Family",
+   "Location": "Seattle, WA",
+   "Service": "Space Planning",
+   "Duration": "5 months",
+   "Year": "2025",
+   "Size": "2,050 sq ft"
+  },
+  "sections": {
+   "The Brief": "The Kesslers loved their neighborhood and their home's bones, but the layout fought them daily — rooms that didn't connect logically, dead-end hallways, and furniture that never quite fit. They wanted the existing footprint to finally make sense.",
+   "The Challenge": "The home's floor plan had grown haphazardly over past additions, leaving circulation paths that doubled back on themselves and rooms whose function didn't match how the family actually used them.",
+   "The Approach": "Without moving a single wall, we rethought room purpose and traffic flow entirely — reassigning functions, opening sightlines with furniture placement rather than construction, and grounding every space in a calm Japandi palette of pale wood and soft linen.",
+   "The Result": "The Kessler Residence now moves the way the family actually does — no renovation required, just a home finally arranged around real life."
+  },
+  "gallery": [
+   "/images/projects/kessler-1.webp",
+   "/images/projects/kessler-2.webp",
+   "/images/projects/kessler-3.webp",
+   "/images/projects/kessler-4.webp",
+   "/images/projects/kessler-5.webp",
+   "/images/projects/kessler-6.webp",
+   "/images/projects/kessler-7.webp",
+   "/images/projects/kessler-8.webp",
+   "/images/projects/kessler-9.webp"
+  ],
+  "n": 11
+ },
+ {
+  "slug": "the-calloway-residence",
+  "title": "The Calloway Residence",
+  "category": "Modern Traditional",
+  "intro": "A formal, dated interior reworked into a home that honors its classic architecture while feeling genuinely livable today.",
+  "cover": "/images/projects/calloway-cover.webp",
+  "facts": {
+   "Client": "James and Priya Calloway",
+   "Location": "Charleston, SC",
+   "Service": "Space Planning",
+   "Duration": "6 months",
+   "Year": "2024",
+   "Size": "3,100 sq ft"
+  },
+  "sections": {
+   "The Brief": "The Calloways bought a home with genuine architectural pedigree — original millwork, high ceilings, real character — but the layout hadn't been touched in decades. They didn't want to erase the history, just make it work for how they actually live now.",
+   "The Challenge": "The home's formal, compartmentalized layout — a leftover from a different era of entertaining — created a string of disconnected, underused rooms that didn't suit a family's everyday rhythm.",
+   "The Approach": "We preserved every piece of original character worth keeping — the millwork, the proportions, the bones — and reworked the layout around it, opening key sightlines and reintroducing furniture with a more contemporary ease, so the home reads as classic, not dated.",
+   "The Result": "The Calloway Residence now holds both truths at once — a home with real architectural history, and one the family actually lives in every day, without ceremony."
+  },
+  "gallery": [
+   "/images/projects/calloway-1.webp",
+   "/images/projects/calloway-2.webp",
+   "/images/projects/calloway-3.webp",
+   "/images/projects/calloway-4.webp",
+   "/images/projects/calloway-5.webp",
+   "/images/projects/calloway-6.webp",
+   "/images/projects/calloway-7.webp",
+   "/images/projects/calloway-8.webp",
+   "/images/projects/calloway-9.webp"
+  ],
+  "n": 11
+ },
+ {
+  "slug": "the-hollis-residence",
+  "title": "The Hollis Residence",
+  "category": "Japandi",
+  "intro": "A cramped, overbuilt starter home reworked into a quiet, uncluttered space that finally has room to breathe.",
+  "cover": "/images/projects/hollis-cover.webp",
+  "facts": {
+   "Client": "The Hollis Family",
+   "Location": "Portland, OR",
+   "Service": "Furniture & Sourcing",
+   "Duration": "4 months",
+   "Year": "2025",
+   "Size": "1,950 sq ft"
+  },
+  "sections": {
+   "The Brief": "The Hollis family didn't need a renovation — the layout worked fine. What they needed was to undo years of accumulated furniture that no longer fit how they lived, and rebuild the home around calm, considered pieces instead.",
+   "The Challenge": "Every room had been furnished piecemeal over a decade, leaving the home visually noisy and cluttered despite a genuinely good floor plan underneath it all.",
+   "The Approach": "We stripped each room back to essentials, then rebuilt with a restrained Japandi palette — pale oak, matte black accents, linen textiles — sourcing every piece intentionally rather than filling space for its own sake.",
+   "The Result": "The Hollis Residence now feels twice as large without a single wall having moved — proof that sourcing and restraint can transform a home as much as construction ever could."
+  },
+  "gallery": [
+   "/images/projects/hollis-1.webp",
+   "/images/projects/hollis-2.webp",
+   "/images/projects/hollis-3.webp",
+   "/images/projects/hollis-4.webp",
+   "/images/projects/hollis-5.webp",
+   "/images/projects/hollis-6.webp",
+   "/images/projects/hollis-7.webp",
+   "/images/projects/hollis-8.webp",
+   "/images/projects/hollis-9.webp"
+  ],
+  "n": 11
+ },
+ {
+  "slug": "the-whitfield-residence",
+  "title": "The Whitfield Residence",
+  "category": "Modern Traditional",
+  "intro": "A grand but tired historic home brought back to life without losing the character that made it special in the first place.",
+  "cover": "/images/projects/whitfield-cover.webp",
+  "facts": {
+   "Client": "The Whitfield Family",
+   "Location": "Boston, MA",
+   "Service": "Renovation & Remodeling",
+   "Duration": "11 months",
+   "Year": "2025",
+   "Size": "3,400 sq ft"
+  },
+  "sections": {
+   "The Brief": "The Whitfields inherited a beautiful but neglected 1920s home — original details intact, but decades of deferred maintenance and outdated systems left it barely livable. They wanted a full restoration that respected the home's age.",
+   "The Challenge": "Years of neglect had left the home's original character buried under outdated finishes, failing systems, and awkward later additions that worked against the house's original architecture rather than with it.",
+   "The Approach": "We restored what was worth saving — original moldings, door hardware, window proportions — and rebuilt everything else around it, updating systems and layout while keeping every decision in conversation with the home's original 1920s bones.",
+   "The Result": "The Whitfield Residence now stands as it was meant to be — a historic home fully restored, fully modern where it needs to be, and unmistakably itself."
+  },
+  "gallery": [
+   "/images/projects/whitfield-1.webp",
+   "/images/projects/whitfield-2.webp",
+   "/images/projects/whitfield-3.webp",
+   "/images/projects/whitfield-4.webp",
+   "/images/projects/whitfield-5.webp",
+   "/images/projects/whitfield-6.webp",
+   "/images/projects/whitfield-7.webp",
+   "/images/projects/whitfield-8.webp",
+   "/images/projects/whitfield-9.webp"
+  ],
+  "n": 11
+ },
+ {
+  "slug": "the-wren-residence",
+  "title": "The Wren Residence",
+  "category": "Minimalist",
+  "intro": "A boxy, over-decorated interior stripped back to its essentials, rebuilt around clean lines and quiet material honesty.",
+  "cover": "/images/projects/wren-cover.webp",
+  "facts": {
+   "Client": "Marcus and Elena Wren",
+   "Location": "Denver, CO",
+   "Service": "Full-Service Design",
+   "Duration": "4 months",
+   "Year": "2025",
+   "Size": "2,100 sq ft"
+  },
+  "sections": {
+   "The Brief": "The Wrens wanted to undo years of accumulated decorating decisions that no longer reflected who they were — heavy drapery, ornate trim, a home that felt like it belonged to someone else. They asked for a clean slate: fewer things, better things, nothing without a reason to be there.",
+   "The Challenge": "The existing interior fought against its own good bones — ornate moldings and heavy window treatments made rooms with genuinely strong proportions feel cluttered and smaller than they were.",
+   "The Approach": "We stripped the space back to raw architecture, then reintroduced only what mattered — clean-lined furniture, a tightly controlled material palette, and negative space treated as a design decision in its own right, not empty leftover room.",
+   "The Result": "The Wren Residence now reads as calm and deliberate — every surface, every object earning its place, with nothing left to distract from the architecture itself."
+  },
+  "gallery": [
+   "/images/projects/wren-1.webp",
+   "/images/projects/wren-2.webp",
+   "/images/projects/wren-3.webp",
+   "/images/projects/wren-4.webp",
+   "/images/projects/wren-5.webp",
+   "/images/projects/wren-6.webp",
+   "/images/projects/wren-7.webp",
+   "/images/projects/wren-8.webp",
+   "/images/projects/wren-9.webp"
+  ],
+  "n": 11
+ },
+ {
+  "slug": "the-prescott-residence",
+  "title": "The Prescott Residence",
+  "category": "Modern Traditional",
+  "intro": "A boxy new build reworked into an architectural, double-height space where concrete, walnut, and stone do all the talking.",
+  "cover": "/images/projects/prescott-cover.webp",
+  "facts": {
+   "Client": "The Prescott Family",
+   "Location": "Austin, TX",
+   "Service": "Full-Service Design",
+   "Duration": "9 months",
+   "Year": "2025",
+   "Size": "3,000 sq ft"
+  },
+  "sections": {
+   "The Brief": "The Prescotts wanted their new build to feel like real architecture, not a spec-built shell with furniture dropped in. They were drawn to raw materials — concrete, dark stone, warm wood — and wanted the house to feel considered from the structure up.",
+   "The Challenge": "The home's generous ceiling heights and open sightlines were there, but the finish palette was generic builder-grade, undercutting the architectural bones the layout already had.",
+   "The Approach": "We leaned into the home's scale rather than softening it — exposed concrete ceiling details, dark polished stone flooring, and rich walnut furniture and millwork, letting each material read honestly rather than disguising the structure.",
+   "The Result": "The Prescott Residence now feels like architecture first, furniture second — a home with real material presence that doesn't need to shout to make an impression."
+  },
+  "gallery": [
+   "/images/projects/prescott-1.webp",
+   "/images/projects/prescott-2.webp",
+   "/images/projects/prescott-3.webp",
+   "/images/projects/prescott-4.webp",
+   "/images/projects/prescott-5.webp",
+   "/images/projects/prescott-6.webp",
+   "/images/projects/prescott-7.webp",
+   "/images/projects/prescott-8.webp",
+   "/images/projects/prescott-9.webp"
+  ],
+  "n": 11
+ }
+]

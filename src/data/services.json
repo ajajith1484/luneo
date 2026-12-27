@@ -1,0 +1,358 @@
+[
+ {
+  "slug": "space-planning",
+  "title": "Space Planning",
+  "stage": "Early Stage",
+  "intro": "We study how you actually live and move through a room, then shape layouts that balance flow, function, and comfort in every space.",
+  "type": "Residential · Commercial",
+  "scope": "New Build · Renovation",
+  "timeline": "2–4 Weeks",
+  "availability": "Full · Partial Spaces",
+  "overview": "The room looks finished, but it never feels right. Furniture is pushed against the walls, doorways get blocked, and you walk around the space instead of through it. Or you are about to build or renovate and want certainty before anything moves. You don't need more furniture. You need a layout that works.",
+  "includedIntro": "Awards and media recognition aren’t the goal, but they remind us that thoughtful design leaves a lasting impact.",
+  "stepsIntro": "A collaborative approach that turns your ideas, needs, and way of living into thoughtful interiors.",
+  "resultIntro": "The final result is a considered plan shaped around your lifestyle, priorities, and the way you want to live.",
+  "cover": "/images/services/space-planning-cover.webp",
+  "overviewImage": [
+   "/images/services/space-planning-overview.webp",
+   "Architect's hand sketching a room layout on a floor plan beside a small wooden scale model"
+  ],
+  "stepsImage": [
+   "/images/services/space-planning-steps.webp",
+   "Two designers pinning floor plans and layout sketches to a pinboard in a design studio"
+  ],
+  "resultImage": [
+   "/images/services/space-planning-result.webp",
+   "Finished space planning package with floor plan, layout options, and flow sheets on a walnut desk"
+  ],
+  "included": [
+   {
+    "label": "Spatial Structure",
+    "title": "Floor Plans",
+    "image": "/images/services/space-planning-included-1.webp"
+   },
+   {
+    "label": "Design Exploration",
+    "title": "Layout Studies",
+    "image": "/images/services/space-planning-included-2.webp"
+   },
+   {
+    "label": "Movement & Access",
+    "title": "Traffic Flow",
+    "image": "/images/services/space-planning-included-3.webp"
+   },
+   {
+    "label": "Functional Balance",
+    "title": "Furniture Placement",
+    "image": "/images/services/space-planning-included-4.webp"
+   }
+  ],
+  "steps": [
+   {
+    "when": "Week 1",
+    "label": "Brief & Measure",
+    "text": "We visit the space, take exact measurements, and learn how you move through it every day. Where you sit, where you drop your keys, and where it feels tight all shape the plan."
+   },
+   {
+    "when": "Week 2",
+    "label": "Explore Layouts",
+    "text": "We draw up two or three layout options and walk you through what each one gives you and what it costs you, so the choice is clear before anything changes."
+   },
+   {
+    "when": "Week 3",
+    "label": "Refine",
+    "text": "You pick a direction and we adjust it until it fits your routine. Doors, paths, and furniture are tested again until nothing feels forced."
+   },
+   {
+    "when": "Week 4",
+    "label": "Final Plan",
+    "text": "You receive the finished floor plan, traffic flow map, and furniture layout, clear enough to hand to a contractor or use to start sourcing."
+   }
+  ],
+  "results": [
+   [
+    "Measured floor plans",
+    "Scaled drawings of your space, based on real dimensions."
+   ],
+   [
+    "Layout options",
+    "Two or three layouts, each with notes on what it gives and what it costs."
+   ],
+   [
+    "Flow & furniture plan",
+    "Clear paths and every piece sized and placed, ready for sourcing."
+   ],
+   [
+    "Next-step guidance",
+    "Clear recommendations for what to design, build, or buy next."
+   ]
+  ]
+ },
+ {
+  "slug": "renovation-remodeling",
+  "title": "Renovation & Remodeling",
+  "stage": "Structural",
+  "intro": "We work with your existing architecture, rethinking layouts, finishes, and structural details to bring an outdated or underused space back to life.",
+  "type": "Residential · Commercial",
+  "scope": "Partial · Full Renovation",
+  "timeline": "4–12 Weeks",
+  "availability": "Existing Spaces",
+  "overview": "The bones are good, but the space has stopped working for you. The finishes are tired, the walls make awkward rooms, and the kitchen was never planned around how you cook. You can picture the change but not the steps between here and there. You don't need to manage every trade. You need one team who carries it from structure to finish.",
+  "includedIntro": "Awards and media recognition aren’t the goal, but they remind us that thoughtful design leaves a lasting impact.",
+  "stepsIntro": "A collaborative approach that turns your ideas, needs, and way of living into thoughtful interiors.",
+  "resultIntro": "The final result is a considered plan shaped around your lifestyle, priorities, and the way you want to live.",
+  "cover": "/images/services/renovation-remodeling-cover.webp",
+  "overviewImage": [
+   "/images/services/renovation-remodeling-overview.webp",
+   "Living room mid-renovation with a plastered wall, exposed brick, and new oak flooring being laid"
+  ],
+  "stepsImage": [
+   "/images/services/renovation-remodeling-steps.webp",
+   "Designer and contractor reviewing plans in a half-renovated living room with fresh plaster and exposed brick  "
+  ],
+  "resultImage": [
+   "/images/services/renovation-remodeling-result.webp",
+   "Finished renovated living room with exposed brick and oak floor, with a handover folder and material samples in the foreground"
+  ],
+  "included": [
+   {
+    "label": "Built Environment",
+    "title": "Structural Planning",
+    "image": "/images/services/renovation-remodeling-included-1.webp"
+   },
+   {
+    "label": "Material Direction",
+    "title": "Material Selection",
+    "image": "/images/services/renovation-remodeling-included-2.webp"
+   },
+   {
+    "label": "Project Execution",
+    "title": "Contractor Coordination",
+    "image": "/images/services/renovation-remodeling-included-3.webp"
+   },
+   {
+    "label": "Process & Compliance",
+    "title": "Permitting Support",
+    "image": "/images/services/renovation-remodeling-included-4.webp"
+   }
+  ],
+  "steps": [
+   {
+    "when": "Weeks 1–2",
+    "label": "Survey & Scope",
+    "text": "We walk the space, document what's there, and agree what changes, what stays, and what it should cost. You get a clear scope before any work begins."
+   },
+   {
+    "when": "Weeks 3–4",
+    "label": "Plan & Select",
+    "text": "We finalise the structural plan, choose materials and finishes, and prepare the drawings and permits. Every decision is made before the first wall is touched."
+   },
+   {
+    "when": "Weeks 5–10",
+    "label": "Build & Coordinate",
+    "text": "We manage the contractors and trades, check progress on site, and solve problems as they appear, so the result matches the design."
+   },
+   {
+    "when": "Weeks 11–12",
+    "label": "Finish & Handover",
+    "text": "We inspect every detail, fix what's left, and hand over a finished space, ready to live in."
+   }
+  ],
+  "results": [
+   [
+    "Structural plan",
+    "Marked drawings showing what changes, what stays, and how the building supports it."
+   ],
+   [
+    "Material schedule",
+    "Every surface, fixture, and finish chosen and documented in one place."
+   ],
+   [
+    "Permits & site schedule",
+    "Approved drawings and a contractor timeline, so the build runs without delays."
+   ],
+   [
+    "A finished space",
+    "Inspected, corrected, and handed over, ready to live in."
+   ]
+  ]
+ },
+ {
+  "slug": "full-service-design",
+  "title": "Full-Service Design",
+  "stage": "Full Scope",
+  "intro": "From the first concept sketch to the last placed object, we manage every stage of the project so your vision comes together without the guesswork.",
+  "type": "Residential · Commercial",
+  "scope": "Full Project Scope",
+  "timeline": "8–16 Weeks",
+  "availability": "Concept · Completion",
+  "overview": "You want the finished home, not the hundreds of decisions between here and there. Contractors, materials, vendors, and timelines all pull in different directions, and nobody holds the full picture. You want one clear vision and someone accountable for it. You don't need to coordinate everything. You need a studio that holds the whole project together.",
+  "includedIntro": "Awards and media recognition aren’t the goal, but they remind us that thoughtful design leaves a lasting impact.",
+  "stepsIntro": "A collaborative approach that turns your ideas, needs, and way of living into thoughtful interiors.",
+  "resultIntro": "The final result is a considered plan shaped around your lifestyle, priorities, and the way you want to live.",
+  "cover": "/images/services/full-service-design-cover.webp",
+  "overviewImage": [
+   "/images/services/full-service-design-overview.webp",
+   "Finished walnut kitchen and dining area with rattan chairs in warm afternoon light"
+  ],
+  "stepsImage": [
+   "/images/services/full-service-design-steps.webp",
+   "Two designers reviewing a 3D render and a material concept board at a studio table"
+  ],
+  "resultImage": [
+   "/images/services/full-service-design-result.webp",
+   "Finished walnut kitchen and dining area with a printed 3D render and concept board in the foreground"
+  ],
+  "included": [
+   {
+    "label": "Design Direction",
+    "title": "Concept Development",
+    "image": "/images/services/full-service-design-included-1.webp"
+   },
+   {
+    "label": "End-to-End Coordination",
+    "title": "Project Management",
+    "image": "/images/services/full-service-design-included-2.webp"
+   },
+   {
+    "label": "Spatial Preview",
+    "title": "3D Visualization",
+    "image": "/images/services/full-service-design-included-3.webp"
+   },
+   {
+    "label": "The Finishing Layer",
+    "title": "Final Styling",
+    "image": "/images/services/full-service-design-included-4.webp"
+   }
+  ],
+  "steps": [
+   {
+    "when": "Weeks 1-3",
+    "label": "Concept & Direction",
+    "text": "We learn how you live, then shape a concept for layout, materials, and mood. You see the full direction before any decision is locked in."
+   },
+   {
+    "when": "Weeks 4-8",
+    "label": "Design & Visualise",
+    "text": "We develop the detailed design and bring it to life in 3D, so you can see every room, finish, and light condition before anything is built or bought."
+   },
+   {
+    "when": "Weeks 9-14",
+    "label": "Build & Source",
+    "text": "We manage the contractors, order the furniture, and coordinate every delivery. You get regular updates, and we handle the problems as they appear."
+   },
+   {
+    "when": "Weeks 15-16",
+    "label": "Style & Reveal",
+    "text": "We install, style, and place the final details, then walk you into a finished space."
+   }
+  ],
+  "results": [
+   [
+    "Design concept",
+    "A complete direction for layout, materials, and mood, agreed before anything starts."
+   ],
+   [
+    "3D visuals",
+    "Realistic renders of every room, so you see the result before it's built."
+   ],
+   [
+    "Managed build",
+    "Contractors, orders, and deliveries handled by us, with regular updates."
+   ],
+   [
+    "Styled home",
+    "Every piece installed and styled, ready for you to walk in."
+   ]
+  ]
+ },
+ {
+  "slug": "furniture-sourcing",
+  "title": "Furniture & Sourcing",
+  "stage": "Sourced For You",
+  "intro": "From statement pieces to the smallest details, we source with your space in mind so everything feels purposeful, balanced, and distinctly yours.",
+  "type": "Residential · Commercial",
+  "scope": "Custom · Ready-Made",
+  "timeline": "2–6 Weeks",
+  "availability": "Local · Global",
+  "overview": "You know the space needs furniture, but not which pieces. Hours of scrolling, sofas that look different in person, a table that arrives too large. Or you want something made once, for this room, not pulled off a shelf. You don't need more options. You need a curated selection that fits your space, your budget, and your taste.",
+  "includedIntro": "Awards and media recognition aren’t the goal, but they remind us that thoughtful design leaves a lasting impact.",
+  "stepsIntro": "A collaborative approach that turns your ideas, needs, and way of living into thoughtful interiors.",
+  "resultIntro": "The final result is a considered plan shaped around your lifestyle, priorities, and the way you want to live.",
+  "cover": "/images/services/furniture-sourcing-cover.webp",
+  "overviewImage": [
+   "/images/services/furniture-sourcing-overview.webp",
+   "Linen fabric swatches and wood finish samples arranged on an oak table"
+  ],
+  "stepsImage": [
+   "/images/services/furniture-sourcing-steps.webp",
+   "Two designers choosing fabric swatches and wood samples at an oak table in a design studio"
+  ],
+  "resultImage": [
+   "/images/services/furniture-sourcing-result.webp",
+   "Styled living corner with a rust armchair and oak table, with fabric and wood samples in the foreground"
+  ],
+  "included": [
+   {
+    "label": "Made For Your Space",
+    "title": "Custom Furniture",
+    "image": "/images/services/furniture-sourcing-included-1.webp"
+   },
+   {
+    "label": "Curated Selection",
+    "title": "Vendor Sourcing",
+    "image": "/images/services/furniture-sourcing-included-2.webp"
+   },
+   {
+    "label": "Tactile Details",
+    "title": "Fabric & Finish Selection",
+    "image": "/images/services/furniture-sourcing-included-3.webp"
+   },
+   {
+    "label": "Final Character",
+    "title": "Art & Accessories",
+    "image": "/images/services/furniture-sourcing-included-4.webp"
+   }
+  ],
+  "steps": [
+   {
+    "when": "Week 1",
+    "label": "Brief & Space Review",
+    "text": "We review your layout, measurements, and budget, and learn what you want each piece to do. This sets the scale, style, and limits for everything we source."
+   },
+   {
+    "when": "Weeks 2-3",
+    "label": "Curate & Present",
+    "text": "We search local and global vendors and present a focused selection, with fabrics, finishes, and custom options for each piece. You see fewer options, chosen for your room."
+   },
+   {
+    "when": "Weeks 4-5",
+    "label": "Approve & Order",
+    "text": "You confirm your choices, and we place the orders, check the details, and track production and delivery with each vendor."
+   },
+   {
+    "when": "Week 6",
+    "label": "Deliver & Place",
+    "text": "We receive each piece, inspect it, and place it in the space, finishing with art and accessories so the room feels complete."
+   }
+  ],
+  "results": [
+   [
+    "Curated shortlist",
+    "A focused selection of pieces chosen for your space, budget, and taste."
+   ],
+   [
+    "Custom pieces",
+    "Furniture made to your size, fabric, and finish."
+   ],
+   [
+    "Managed orders",
+    "Every order placed, tracked, and checked on arrival."
+   ],
+   [
+    "Placed & styled",
+    "Each piece positioned, with art and accessories to finish the room."
+   ]
+  ]
+ }
+]
